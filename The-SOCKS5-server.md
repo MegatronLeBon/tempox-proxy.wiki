@@ -1,1 +1,0 @@
-The default port of the server is 6767 (yup, the 6-7 kiddo)
